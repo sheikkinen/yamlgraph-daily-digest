@@ -9,6 +9,7 @@ state store, and the publication channel.
 ## Latest digests
 
 <!-- digest-index -->
+- [2026-12-15](digests/2026-12-15.md)
 - [2026-12-13](digests/2026-12-13.md)
 - [2026-12-12](digests/2026-12-12.md)
 - [2026-12-11](digests/2026-12-11.md)
@@ -22,7 +23,6 @@ state store, and the publication channel.
 - [2026-12-03](digests/2026-12-03.md)
 - [2026-12-02](digests/2026-12-02.md)
 - [2026-11-30](digests/2026-11-30.md)
-- [2026-11-29](digests/2026-11-29.md)
 <!-- /digest-index -->
 
 ## How it works
